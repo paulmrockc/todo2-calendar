@@ -1,0 +1,90 @@
+========================================
+📋 COPY THESE COMMANDS TO YOUR TERMINAL
+========================================
+
+Step 1: Install Command Line Tools (if needed)
+-----------------------------------------------
+xcode-select --install
+
+(Wait for popup, click "Install", wait for completion - about 5-10 minutes)
+
+
+Step 2: Navigate to Project
+----------------------------
+cd "/Users/pm/Documents/Projects AI /todo-calendar"
+
+
+Step 3: Initialize Git
+-----------------------
+git init
+
+
+Step 4: Add All Files
+----------------------
+git add .
+
+
+Step 5: Create Commit
+----------------------
+git commit -m "Initial commit: To-Do + Calendar app with drag & drop weekly view
+
+Features:
+- Task management with priority levels (Low, Medium, High)
+- Weekly calendar view with time slots (8 AM - 10 PM)
+- Drag and drop task scheduling
+- Unscheduled tasks sidebar
+- Priority-based color coding (Blue/Yellow/Red)
+- Week navigation controls
+- Date/time/duration pickers
+- Modern UI with Tailwind CSS + shadcn/ui
+- Dark mode support
+
+Tech Stack:
+- Next.js 16, React 19, TypeScript
+- Tailwind CSS, shadcn/ui
+- @dnd-kit, date-fns, lucide-react
+
+🤖 Generated with Claude Code
+https://claude.com/claude-code
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+
+
+Step 6: Set Branch to Main
+---------------------------
+git branch -M main
+
+
+Step 7: Add GitHub Remote
+--------------------------
+git remote add origin https://github.com/paulmrockc/To-Do-App-.git
+
+
+Step 8: Push to GitHub
+-----------------------
+git push -u origin main
+
+
+========================================
+✅ DONE! Check your repository at:
+https://github.com/paulmrockc/To-Do-App-
+========================================
+
+
+TROUBLESHOOTING:
+----------------
+
+If you get "remote already exists" error:
+git remote remove origin
+git remote add origin https://github.com/paulmrockc/To-Do-App-.git
+git push -u origin main
+
+If you get authentication error:
+- Use your GitHub username when prompted
+- Use a Personal Access Token (not password)
+- Create token at: https://github.com/settings/tokens
+
+If you need to force push (only if repo already has content):
+git push -u origin main --force
+
+========================================
